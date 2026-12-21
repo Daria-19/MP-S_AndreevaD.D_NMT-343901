@@ -1,0 +1,150 @@
+﻿@model Practic_MPIS_AndreevaD.D_.Models.IndexViewModel
+
+@{
+    ViewData["Title"] = "Расчёт теплообмена";
+}
+
+<h1 class="mb-4">Расчёт теплообмена в противоточном движении кусковых материалов и газов</h1>
+
+<form asp-controller="Home" asp-action="Index" method="post" class="mb-4">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label asp-for="Input.H0" class="form-label">Высота слоя H0, м</label>
+            <input asp-for="Input.H0" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.H0" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.Dapparatus" class="form-label">Диаметр аппарата D, м</label>
+            <input asp-for="Input.Dapparatus" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.Dapparatus" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.tMaterial" class="form-label">Начальная температура материала t', °C</label>
+            <input asp-for="Input.tMaterial" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.tMaterial" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.tGas" class="form-label">Начальная температура газа T', °C</label>
+            <input asp-for="Input.tGas" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.tGas" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.wGas" class="form-label">Скорость газа w, м/с</label>
+            <input asp-for="Input.wGas" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.wGas" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.Cgas" class="form-label">Теплоёмкость газа Cг, кДж/(м³·К)</label>
+            <input asp-for="Input.Cgas" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.Cgas" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.Gmaterial" class="form-label">Расход материала G, кг/с</label>
+            <input asp-for="Input.Gmaterial" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.Gmaterial" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.Cmaterial" class="form-label">Теплоёмкость материала Cм, кДж/(кг·К)</label>
+            <input asp-for="Input.Cmaterial" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.Cmaterial" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.alphaV" class="form-label">Объёмный коэффициент теплоотдачи αv, Вт/(м³·К)</label>
+            <input asp-for="Input.alphaV" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.alphaV" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-4">
+            <label asp-for="Input.Step" class="form-label">Шаг расчёта по высоте, м</label>
+            <input asp-for="Input.Step" type="number" step="any" class="form-control" placeholder="Введите значение" />
+            <span asp-validation-for="Input.Step" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Рассчитать</button>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Очистить</a>
+    </div>
+</form>
+
+@if (Model.Result != null)
+{
+    <div class="mb-3">
+        <strong>Справочные параметры расчёта:</strong><br />
+        Площадь поперечного сечения аппарата, м²: @Model.Result.Area.ToString("F4")<br />
+        Отношение теплоёмкостей потоков m, отн. ед.: @Model.Result.m.ToString("F4")<br />
+        Полная относительная высота слоя Y0, отн. ед.: @Model.Result.Y0.ToString("F4")
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped table-sm align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th rowspan="2" class="align-middle">Наименование параметра</th>
+                    <th colspan="@Model.Result.Points.Count" class="text-center">Координата по высоте слоя, м</th>
+                </tr>
+                <tr>
+                    @foreach (var point in Model.Result.Points)
+                    {
+                        <th class="text-center">@point.YCoordinate.ToString("F2")</th>
+                    }
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Температура материала, °C</td>
+                    @foreach (var point in Model.Result.Points)
+                    {
+                        <td>@point.MaterialTemperature.ToString("F2")</td>
+                    }
+                </tr>
+                <tr>
+                    <td>Температура газа, °C</td>
+                    @foreach (var point in Model.Result.Points)
+                    {
+                        <td>@point.GasTemperature.ToString("F2")</td>
+                    }
+                </tr>
+                <tr>
+                    <td>Разность температур (материал − газ), °C</td>
+                    @foreach (var point in Model.Result.Points)
+                    {
+                        <td>@point.TemperatureDifference.ToString("F2")</td>
+                    }
+                </tr>
+            </tbody>
+        </table>
+    </div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Скрываем сообщение об ошибке сразу, как только пользователь начал ввод в это поле
+        document.addEventListener("input", function (e) {
+            if (!e.target || !e.target.matches("input")) return;
+
+            var name = e.target.name;
+            if (!name) return;
+
+            var span = document.querySelector('[data-valmsg-for="' + name + '"]');
+            if (span) {
+                span.textContent = "";
+                span.classList.remove("field-validation-error");
+                span.classList.add("field-validation-valid");
+            }
+
+            e.target.classList.remove("input-validation-error");
+        });
+    </script>
+}

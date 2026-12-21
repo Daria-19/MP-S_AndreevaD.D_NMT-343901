@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Practic_MPIS_AndreevaD.D..props" />
+</Project>

@@ -1,0 +1,11 @@
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\bin\Debug\net8.0\HeatTransferCalculation.deps.json
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\bin\Debug\net8.0\HeatTransferCalculation.dll
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\bin\Debug\net8.0\HeatTransferCalculation.pdb
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.AssemblyInfoInputs.cache
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.AssemblyInfo.cs
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.csproj.CoreCompileInputs.cache
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.dll
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\refint\HeatTransferCalculation.dll
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\HeatTransferCalculation.pdb
+C:\Теория информационных процессов и систем ГУРИН\МПИС Практика\MP&S_AndreevaD.D_NMT-343901\Practic_MPIS_AndreevaD.D\HeatTransferCalculation\obj\Debug\net8.0\ref\HeatTransferCalculation.dll
