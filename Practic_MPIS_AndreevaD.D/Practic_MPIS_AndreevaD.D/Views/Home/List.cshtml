@@ -1,0 +1,44 @@
+﻿@model List<Practic_MPIS_AndreevaD.D_.Data.InputData>
+
+@{
+    ViewData["Title"] = "Варианты расчётов";
+}
+
+<div class="text-left">
+    <table class="table">
+        <tr>
+            <th>Id</th>
+            <th>H0</th>
+            <th>Dapparatus</th>
+            <th>tMaterial</th>
+            <th>tGas</th>
+            <th>wGas</th>
+            <th>Cgas</th>
+            <th>Gmaterial</th>
+            <th>Cmaterial</th>
+            <th>alphaV</th>
+            <th>Step</th>
+            <th>Действия</th>
+        </tr>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.H0</td>
+                <td>@item.Dapparatus</td>
+                <td>@item.tMaterial</td>
+                <td>@item.tGas</td>
+                <td>@item.wGas</td>
+                <td>@item.Cgas</td>
+                <td>@item.Gmaterial</td>
+                <td>@item.Cmaterial</td>
+                <td>@item.alphaV</td>
+                <td>@item.Step</td>
+                <td>
+                    <a href="/home/Index/@item.Id">Открыть</a>
+                    <a href="/home/remove/@item.Id">Удалить</a>
+                </td>
+            </tr>    
+        }
+    </table>
+</div>

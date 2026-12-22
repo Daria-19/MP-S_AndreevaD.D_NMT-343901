@@ -1,5 +1,7 @@
 using System.Globalization;
 using Microsoft.AspNetCore.Localization;
+using Microsoft.EntityFrameworkCore;
+using Practic_MPIS_AndreevaD.D_.Data;
 
 namespace Practic_MPIS_AndreevaD.D_
 {
@@ -8,6 +10,10 @@ namespace Practic_MPIS_AndreevaD.D_
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
+            var connectionString = builder.Configuration.GetConnectionString("TeploobmenConnectionString");
+
+            builder.Services.AddDbContext<TeploobmenContext>(o => o.UseSqlite(connectionString));
 
             builder.Services.AddControllersWithViews(options =>
             {

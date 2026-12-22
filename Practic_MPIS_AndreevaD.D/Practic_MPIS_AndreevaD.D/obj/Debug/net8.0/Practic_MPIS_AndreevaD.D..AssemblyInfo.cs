@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Practic_MPIS_AndreevaD.D.")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b95edc008bc9b51b02049cca682754be77b60058")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8fe03d88ee243891b97458c247b28473d610213")]
 [assembly: System.Reflection.AssemblyProductAttribute("Practic_MPIS_AndreevaD.D.")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Practic_MPIS_AndreevaD.D.")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
