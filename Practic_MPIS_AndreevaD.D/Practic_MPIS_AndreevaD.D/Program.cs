@@ -1,4 +1,5 @@
 using System.Globalization;
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.EntityFrameworkCore;
 using Practic_MPIS_AndreevaD.D_.Data;
@@ -27,6 +28,14 @@ namespace Practic_MPIS_AndreevaD.D_
                 messages.SetValueIsInvalidAccessor(x => $"Некорректное значение '{x}'.");
             });
 
+            builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
+                .AddCookie(options =>
+                {
+                    options.LoginPath = "/login";
+                    options.Cookie.Name = "Secret";
+                });
+            builder.Services.AddAuthorization();
+
             builder.Services.Configure<RequestLocalizationOptions>(options =>
             {
                 var ruCulture = new CultureInfo("ru-RU");
@@ -46,6 +55,8 @@ namespace Practic_MPIS_AndreevaD.D_
 
             app.UseStaticFiles();
             app.UseRouting();
+
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapControllerRoute(

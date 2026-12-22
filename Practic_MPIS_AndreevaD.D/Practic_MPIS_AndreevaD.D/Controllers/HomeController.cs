@@ -1,3 +1,4 @@
+using System.Security.Claims;
 using HeatTransferCalculation.Models;
 using HeatTransferCalculation.Services;
 using Microsoft.AspNetCore.Mvc;
@@ -66,7 +67,17 @@ namespace Practic_MPIS_AndreevaD.D_.Controllers
 
         public IActionResult List()
         {
-           var model =  _context.InputDatas.ToList();
+
+            int? userId = null;
+
+            if (this.User.Identity.IsAuthenticated)
+            {
+                userId = int.Parse(this.User.FindFirst("UserId").Value);
+            }
+
+            var model =  _context.InputDatas
+                .Where(x => x.UserId == null || x.UserId == userId)
+                .ToList();
             return View(model);
         }
 
@@ -102,8 +113,19 @@ namespace Practic_MPIS_AndreevaD.D_.Controllers
 
                 // Сохранение исходных данных варианта в БД
                 var input = model.Input;
+                
+
+                int? userId = null;
+
+                if (this.User.Identity.IsAuthenticated)
+                {
+                    userId = int.Parse(this.User.FindFirst("UserId").Value);
+                }
+                             
+
                 var record = new InputData
                 {
+                    UserId = userId,
                     H0 = input.H0 ?? 0,
                     Dapparatus = input.Dapparatus ?? 0,
                     tMaterial = input.tMaterial ?? 0,

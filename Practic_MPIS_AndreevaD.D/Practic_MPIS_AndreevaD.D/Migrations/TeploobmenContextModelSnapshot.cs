@@ -44,6 +44,9 @@ namespace Practic_MPIS_AndreevaD.D_.Migrations
                     b.Property<double?>("Step")
                         .HasColumnType("REAL");
 
+                    b.Property<int?>("UserId")
+                        .HasColumnType("INTEGER");
+
                     b.Property<double?>("alphaV")
                         .HasColumnType("REAL");
 
@@ -59,6 +62,25 @@ namespace Practic_MPIS_AndreevaD.D_.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("InputDatas");
+                });
+
+            modelBuilder.Entity("Practic_MPIS_AndreevaD.D_.Data.User", b =>
+                {
+                    b.Property<int>("UserId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("UserId");
+
+                    b.ToTable("Users");
                 });
 #pragma warning restore 612, 618
         }

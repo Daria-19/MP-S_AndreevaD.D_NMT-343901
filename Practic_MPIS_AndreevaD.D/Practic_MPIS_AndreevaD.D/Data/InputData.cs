@@ -7,6 +7,8 @@ namespace Practic_MPIS_AndreevaD.D_.Data
         [Key]
         public int Id { get; set; }
 
+        public int? UserId { get; set; }
+
         public double? H0 { get; set; }
 
         public double? Dapparatus { get; set; }
