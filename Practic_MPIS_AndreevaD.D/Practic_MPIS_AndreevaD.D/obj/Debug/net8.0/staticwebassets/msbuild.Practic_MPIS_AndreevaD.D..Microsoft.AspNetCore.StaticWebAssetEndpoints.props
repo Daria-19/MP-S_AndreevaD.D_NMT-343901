@@ -24,6 +24,30 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 21 Dec 2026 05:28:02 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Practic_MPIS_AndreevaD.D./js/chart.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\chart.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2\u002BxNkM99kiA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"413010"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2\u002BxNkM99kiA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Dec 2026 18:08:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Practic_MPIS_AndreevaD.D./js/chart.umd.9lzxdfo61p.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\chart.umd.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9lzxdfo61p"},{"Name":"integrity","Value":"sha256-bfsIVIqqPdJ5LYYU0Ify\u002Bcab6EGy4hEnzPQA\u002BcZulhk="},{"Name":"label","Value":"_content/Practic_MPIS_AndreevaD.D./js/chart.umd.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"212615"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022bfsIVIqqPdJ5LYYU0Ify\u002Bcab6EGy4hEnzPQA\u002BcZulhk=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Dec 2026 18:29:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Practic_MPIS_AndreevaD.D./js/chart.umd.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\chart.umd.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-bfsIVIqqPdJ5LYYU0Ify\u002Bcab6EGy4hEnzPQA\u002BcZulhk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"212615"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022bfsIVIqqPdJ5LYYU0Ify\u002Bcab6EGy4hEnzPQA\u002BcZulhk=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Dec 2026 18:29:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Practic_MPIS_AndreevaD.D./js/chart.x4hns5na1p.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\chart.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"x4hns5na1p"},{"Name":"integrity","Value":"sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2\u002BxNkM99kiA="},{"Name":"label","Value":"_content/Practic_MPIS_AndreevaD.D./js/chart.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"413010"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2\u002BxNkM99kiA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Dec 2026 18:08:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/Practic_MPIS_AndreevaD.D./js/site.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>

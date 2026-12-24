@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "610RSVNlwMF/t6ZzzF49SJQmuAgejri1I+DTuU0v/Po=",
+  "Hash": "6eBkHSL2WZBAutu30mTM8UiyqK91xG7yWRJXWMhjmEc=",
   "Source": "Practic_MPIS_AndreevaD.D.",
   "BasePath": "_content/Practic_MPIS_AndreevaD.D.",
   "Mode": "Default",
@@ -99,6 +99,48 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.js",
+      "SourceId": "Practic_MPIS_AndreevaD.D.",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\",
+      "BasePath": "_content/Practic_MPIS_AndreevaD.D.",
+      "RelativePath": "js/chart#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "x4hns5na1p",
+      "Integrity": "gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\chart.js"
+    },
+    {
+      "Identity": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.umd.js",
+      "SourceId": "Practic_MPIS_AndreevaD.D.",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\",
+      "BasePath": "_content/Practic_MPIS_AndreevaD.D.",
+      "RelativePath": "js/chart.umd#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9lzxdfo61p",
+      "Integrity": "bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\chart.umd.js"
     },
     {
       "Identity": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\site.js",
@@ -1481,6 +1523,170 @@
         {
           "Name": "integrity",
           "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.js",
+      "AssetFile": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "413010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:08:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.umd.9lzxdfo61p.js",
+      "AssetFile": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.umd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212615"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:29:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9lzxdfo61p"
+        },
+        {
+          "Name": "label",
+          "Value": "js/chart.umd.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.umd.js",
+      "AssetFile": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.umd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212615"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:29:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.x4hns5na1p.js",
+      "AssetFile": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "413010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:08:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x4hns5na1p"
+        },
+        {
+          "Name": "label",
+          "Value": "js/chart.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA="
         }
       ]
     },

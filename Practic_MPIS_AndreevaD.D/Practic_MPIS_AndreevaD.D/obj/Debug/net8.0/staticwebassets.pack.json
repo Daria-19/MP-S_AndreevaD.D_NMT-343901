@@ -13,6 +13,14 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.js",
+      "PackagePath": "staticwebassets\\js\\chart.js"
+    },
+    {
+      "Id": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\chart.umd.js",
+      "PackagePath": "staticwebassets\\js\\chart.umd.js"
+    },
+    {
       "Id": "C:\\Теория информационных процессов и систем ГУРИН\\МПИС Практика\\MP&S_AndreevaD.D_NMT-343901\\Practic_MPIS_AndreevaD.D\\Practic_MPIS_AndreevaD.D\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },

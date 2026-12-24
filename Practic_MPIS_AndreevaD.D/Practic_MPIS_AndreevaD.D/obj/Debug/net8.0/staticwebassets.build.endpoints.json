@@ -249,6 +249,170 @@
       ]
     },
     {
+      "Route": "js/chart.js",
+      "AssetFile": "js/chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "413010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:08:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.umd.9lzxdfo61p.js",
+      "AssetFile": "js/chart.umd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212615"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:29:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9lzxdfo61p"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk="
+        },
+        {
+          "Name": "label",
+          "Value": "js/chart.umd.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.umd.js",
+      "AssetFile": "js/chart.umd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212615"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:29:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bfsIVIqqPdJ5LYYU0Ify+cab6EGy4hEnzPQA+cZulhk="
+        }
+      ]
+    },
+    {
+      "Route": "js/chart.x4hns5na1p.js",
+      "AssetFile": "js/chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "413010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Dec 2026 18:08:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x4hns5na1p"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gXbBVzsH3kBvUz3bCjlqmGYTfyszSl2v2+xNkM99kiA="
+        },
+        {
+          "Name": "label",
+          "Value": "js/chart.js"
+        }
+      ]
+    },
+    {
       "Route": "js/site.js",
       "AssetFile": "js/site.js",
       "Selectors": [],
